@@ -4,5 +4,5 @@ Most the the WAS content has migrated to Internet Archive's Archive-It Service. 
 
 If you would like further information about WAS migration, read the [CDLINFO article](If would like further information about WAS migration, read CDLINFO article.)
 
-WAS Team
+WAS Team<br>
 washelp@ucop.edu
