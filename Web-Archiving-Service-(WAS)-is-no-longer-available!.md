@@ -1,6 +1,6 @@
 ![WAS logo](http://www.cdlib.org/services/uc3/images/WAS.jpg)
 
-The Web Archiving Service (WAS) is collections and all core infrastructure activities, i.e., crawling, indexing, search, display, and storage, have been transferred to Archive-It. 
+The Web Archiving Service (WAS) collections and all core infrastructure activities, i.e., crawling, indexing, search, display, and storage, have been transferred to Archive-It. 
 
 You can visit their site and search by collection name or organization:[https://archive-it.org/](https://archive-it.org/)
 
