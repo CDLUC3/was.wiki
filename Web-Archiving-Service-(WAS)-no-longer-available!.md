@@ -6,5 +6,5 @@ You can visit their site and search by collection name or organization:[https://
 
 If you would like further information about WAS migration, read the [CDLINFO article](http://www.cdlib.org/cdlinfo/2015/01/14/announcing-a-new-partnership-california-digital-library-uc-libraries-and-internet-archives-archive-it-service/).
 
-WAS Team
+WAS Team </br>
 washelp@ucop.edu
